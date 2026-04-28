@@ -1,0 +1,27 @@
+# Beauty Salon Management System
+
+## 📌 Description
+A web-based application designed to manage salon operations, including appointments, customers, services, and staff. The system helps streamline daily salon activities and improve overall efficiency.
+
+## ⚠️ Contribution Note
+This project was developed in collaboration with a senior developer. I contributed to specific features and assisted in understanding and implementing real-world application workflows during my learning phase.
+
+## 🚀 Features
+- Appointment booking system  
+- Customer management  
+- Service management  
+- Admin dashboard  
+- Staff management  
+
+## 🛠️ Tech Stack
+- PHP / Laravel  
+- HTML  
+- CSS  
+- JavaScript  
+- MySQL   
+2. Set up the database  
+3. Configure environment settings  
+4. Run the project on localhost  
+
+## 👩‍💻 Author
+Sibgha
